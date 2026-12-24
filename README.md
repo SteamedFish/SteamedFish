@@ -37,20 +37,20 @@
 ![Languages](https://wakatime.com/share/@SteamedFish/1c5e5366-0e9e-40d8-ac85-d630f61b69c6.svg)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C109%20hrs%2020%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C594%20hrs%2040%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-397%20hrs%202%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-974%20hrs%2038%20mins-blue?style=flat)
 
-📅 **I'm Most Productive on Tuesday** 
+📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   851 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.27 % 
-Tuesday                  853 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
-Wednesday                695 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
-Thursday                 759 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.40 % 
-Friday                   664 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.48 % 
-Saturday                 609 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.36 % 
-Sunday                   496 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
+Monday                   862 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
+Tuesday                  858 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.23 % 
+Wednesday                703 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
+Thursday                 763 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.32 % 
+Friday                   665 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.35 % 
+Saturday                 629 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.63 % 
+Sunday                   501 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.06 % 
 ```
 
 
@@ -58,51 +58,51 @@ Sunday                   496 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    38 hrs 24 mins      ███████████░░░░░░░░░░░░░░   43.29 % 
-Markdown                 24 hrs 12 mins      ███████░░░░░░░░░░░░░░░░░░   27.28 % 
-Python                   7 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   07.89 % 
-YAML                     3 hrs 32 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.99 % 
-Bash                     3 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.66 % 
+Other                    33 hrs 4 mins       ████████░░░░░░░░░░░░░░░░░   30.11 % 
+Rust                     27 hrs 33 mins      ██████░░░░░░░░░░░░░░░░░░░   25.10 % 
+Markdown                 25 hrs 16 mins      ██████░░░░░░░░░░░░░░░░░░░   23.01 % 
+Python                   4 hrs 45 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.34 % 
+JSON                     4 hrs 44 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 % 
 
 🔥 Editors: 
-Unknown Editor           42 hrs 15 mins      ████████████░░░░░░░░░░░░░   47.63 % 
-Firefox                  34 hrs 43 mins      ██████████░░░░░░░░░░░░░░░   39.14 % 
-Opencode Cli             5 hrs 26 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.14 % 
-OpenCode                 5 hrs 22 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
-K                        36 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
+Opencode Cli             68 hrs 38 mins      ████████████████░░░░░░░░░   62.49 % 
+OpenCode                 21 hrs 14 mins      █████░░░░░░░░░░░░░░░░░░░░   19.35 % 
+Firefox                  15 hrs 22 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.99 % 
+K                        2 hrs 37 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.39 % 
+Step                     1 hr 2 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.94 % 
 
 💻 Operating System: 
-Linux                    88 hrs 44 mins      █████████████████████████   100.00 % 
+Linux                    109 hrs 50 mins     █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 52 hrs 34 mins (59.24%)
+⏱ AI Coding Time: 94 hrs 26 mins (85.98%)
 
-✍️ 126,368 lines written by AI, 33 lines written by hand (99.97% AI-written)
+✍️ 9,760 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 15,629,294 Input Tokens, 2,609,931 Output Tokens
+🔤 156,173,229 Input Tokens, 21,363,140 Output Tokens
 
-💵 $2116.77 Estimated AI Cost This Week
+💵 $17407.99 Estimated AI Cost This Week
 
-🧠 88 AI Sessions, 188 AI Prompts
+🧠 320 AI Sessions, 752 AI Prompts
 
-DeepSeek                 10,032 lines        ██████████████░░░░░░░░░░░   56.60 % 
-Kimi-For-Coding          4,455 lines         ██████░░░░░░░░░░░░░░░░░░░   25.14 % 
-K                        1,758 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   09.92 % 
-Opencode-Cli             825 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
-Step                     445 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.51 % 
+DeepSeek                 4,467 lines         ███████████░░░░░░░░░░░░░░   44.35 % 
+Kimi-For-Coding          3,358 lines         ████████░░░░░░░░░░░░░░░░░   33.34 % 
+Step                     1,253 lines         ███░░░░░░░░░░░░░░░░░░░░░░   12.44 % 
+GLM                      564 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   05.60 % 
+K                        426 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.97% of written lines came from AI
-📄 Detailed Prompter — average 637 characters per prompt
+🤖 AI-Driven — 100.0% of written lines came from AI
+📄 Detailed Prompter — average 1,153 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0.03% of changed lines were hand-edited
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 01/11/2026 13:18:49 UTC
+ Last Updated on 24/12/2026 02:52:25 UTC
 <!--END_SECTION:waka-->
 
 
