@@ -37,9 +37,9 @@
 ![Languages](https://wakatime.com/share/@SteamedFish/1c5e5366-0e9e-40d8-ac85-d630f61b69c6.svg)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C627%20hrs%2023%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C637%20hrs%209%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C011%20hrs%2054%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C023%20hrs%2039%20mins-blue?style=flat)
 
 📅 **I'm Most Productive on Monday** 
 
@@ -58,51 +58,51 @@ Sunday                   501 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    35 hrs 8 mins       █████████░░░░░░░░░░░░░░░░   34.94 % 
-Markdown                 19 hrs 23 mins      █████░░░░░░░░░░░░░░░░░░░░   19.28 % 
-Python                   14 hrs 22 mins      ████░░░░░░░░░░░░░░░░░░░░░   14.28 % 
-Rust                     13 hrs 57 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.88 % 
-JSON                     4 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.11 % 
+Other                    37 hrs 57 mins      ██████████░░░░░░░░░░░░░░░   38.63 % 
+Markdown                 18 hrs 57 mins      █████░░░░░░░░░░░░░░░░░░░░   19.29 % 
+Python                   17 hrs 57 mins      █████░░░░░░░░░░░░░░░░░░░░   18.27 % 
+Rust                     6 hrs 22 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.49 % 
+Bash                     5 hrs 39 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.76 % 
 
 🔥 Editors: 
-Opencode Cli             49 hrs 1 min        ████████████░░░░░░░░░░░░░   48.74 % 
-OpenCode                 31 hrs 42 mins      ████████░░░░░░░░░░░░░░░░░   31.53 % 
-Firefox                  16 hrs 46 mins      ████░░░░░░░░░░░░░░░░░░░░░   16.68 % 
-K                        1 hr 55 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.91 % 
-Aitopia Local            44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
+Opencode Cli             38 hrs 47 mins      ██████████░░░░░░░░░░░░░░░   39.47 % 
+OpenCode                 38 hrs 32 mins      ██████████░░░░░░░░░░░░░░░   39.23 % 
+Firefox                  17 hrs 49 mins      █████░░░░░░░░░░░░░░░░░░░░   18.15 % 
+K                        1 hr 56 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.98 % 
+Aitopia Local            44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
 
 💻 Operating System: 
-Linux                    100 hrs 34 mins     █████████████████████████   100.00 % 
+Linux                    98 hrs 15 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 83 hrs 47 mins (83.32%)
+⏱ AI Coding Time: 80 hrs 25 mins (81.84%)
 
-✍️ 8,461 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 7,903 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 169,641,191 Input Tokens, 24,317,281 Output Tokens
+🔤 160,281,600 Input Tokens, 24,078,632 Output Tokens
 
-💵 $17480.86 Estimated AI Cost This Week
+💵 $17176.48 Estimated AI Cost This Week
 
-🧠 291 AI Sessions, 727 AI Prompts
+🧠 265 AI Sessions, 711 AI Prompts
 
-K                        3,702 lines         ███████████░░░░░░░░░░░░░░   42.11 % 
-DeepSeek                 3,695 lines         ███████████░░░░░░░░░░░░░░   42.03 % 
-Step                     744 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   08.46 % 
-Kimi-For-Coding          647 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   07.36 % 
-Aitopia-Local            4 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+K                        6,888 lines         ███████████████████░░░░░░   76.43 % 
+DeepSeek                 833 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   09.24 % 
+Step                     744 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   08.26 % 
+Kimi-For-Coding          543 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
+Aitopia-Local            4 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,707 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
+📚 Verbose Prompter — average 3,088 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 27/12/2026 13:07:03 UTC
+ Last Updated on 27/12/2026 22:13:28 UTC
 <!--END_SECTION:waka-->
 
 
